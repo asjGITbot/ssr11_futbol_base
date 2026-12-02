@@ -1,0 +1,10 @@
+/* R11: use approved cinematic assets only when successfully loaded. No layout changes. */
+.cinematic-home.cinematic-bg-r11::before{
+ background-image:url('../img/masters/cinematic/fondo_cancha_epica.webp');
+ filter:none;
+}
+.cinematic-inner.cinematic-bg-r11::before{filter:brightness(.78)}
+.stable-r09.cinematic-ball-r11 .cinema-ball-wrap .cinema-ball{filter:none}
+.stable-r09.cinematic-ball-r11 .cinema-ball-wrap::before,
+.stable-r09.cinematic-ball-r11 .cinema-ball-wrap::after,
+.stable-r09.cinematic-ball-r11 .cinema-art .ball-light{display:none}
