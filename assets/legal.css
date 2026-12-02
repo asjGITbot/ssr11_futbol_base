@@ -1,7 +1,7 @@
 /* SSR11 — wide glass layout; desktop first, mobile responsive */
 :root{color-scheme:dark;--gold:#ffd18b;--accent:#ff8e27;--body:#fff1e5;--outline:rgba(255,173,69,.68)}
 *{box-sizing:border-box}
-.policy-page{margin:0;min-height:100vh;min-height:100dvh;overflow-x:hidden;color:var(--body);font:16px/1.7 Arial,Helvetica,sans-serif;background-color:#100608;background-image:linear-gradient(180deg,rgba(8,2,4,.13),rgba(8,4,6,.20) 60%,rgba(8,4,6,.32)),url('../img/web.png');background-repeat:no-repeat;background-size:cover;background-position:center center;background-attachment:fixed}
+.policy-page{margin:0;min-height:100vh;min-height:100dvh;overflow-x:hidden;color:var(--body);font:16px/1.7 Arial,Helvetica,sans-serif;background-color:#100608;background-image:linear-gradient(180deg,rgba(8,2,4,.13),rgba(8,4,6,.20) 60%,rgba(8,4,6,.32)),url('../img/compositions/legacy/web.png');background-repeat:no-repeat;background-size:cover;background-position:center center;background-attachment:fixed}
 .policy-page::before{content:none}
 .policy-page a{color:var(--gold);overflow-wrap:anywhere}
 .policy-page a:hover{color:#fff7de}
@@ -48,7 +48,7 @@
 .stage .legal-nav--overlay a{min-height:clamp(23px,2.3vw,34px);padding:clamp(4px,.45vw,7px) clamp(7px,.65vw,13px);font-size:clamp(9px,.75vw,13px)}
 
 @media(max-width:1050px){
- .policy-page{background-image:linear-gradient(180deg,rgba(8,2,4,.2),rgba(8,4,6,.26) 65%,rgba(8,4,6,.35)),url('../img/tablet.png')}
+ .policy-page{background-image:linear-gradient(180deg,rgba(8,2,4,.2),rgba(8,4,6,.26) 65%,rgba(8,4,6,.35)),url('../img/compositions/legacy/tablet.png')}
  .policy-header{width:min(97%,1100px);padding:12px 14px 0;gap:14px}
  .brand-logo{width:156px}
  .legal-nav{gap:6px}
@@ -69,7 +69,7 @@
  .about-content .about-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:600px){
- .policy-page{background-image:linear-gradient(180deg,rgba(8,2,4,.22),rgba(8,4,6,.33) 65%,rgba(8,4,6,.42)),url('../img/movil.png');background-position:center center;background-size:cover;background-attachment:scroll}
+ .policy-page{background-image:linear-gradient(180deg,rgba(8,2,4,.22),rgba(8,4,6,.33) 65%,rgba(8,4,6,.42)),url('../img/compositions/legacy/movil.png');background-position:center center;background-size:cover;background-attachment:scroll}
  .policy-header{padding:10px 12px 0}
  .brand-logo{width:135px}
  .policy-header .legal-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}

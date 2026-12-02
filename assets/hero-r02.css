@@ -1,0 +1,57 @@
+/* SSR11 R02: artwork layers, genuine HTML links, five adaptive layouts. */
+.home-page.layered-home{background:#160b06 url('../img/masters/backgrounds/stadium_header.png') center center/cover no-repeat;color:#fff;font-family:Arial,Helvetica,sans-serif;isolation:isolate}
+.layered-home>.app-nav{background:rgba(12,6,5,.82);backdrop-filter:blur(12px)}
+.layered-host{container-type:normal;display:flex;align-items:stretch;justify-content:stretch;overflow:auto}
+.hero{width:100%;min-height:100%;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:clamp(5px,1.2vh,18px);padding:clamp(8px,2.1vw,38px) clamp(12px,3.8vw,72px);background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.12) 58%,rgba(0,0,0,.58));}
+.hero-art{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:42% 58%;align-items:center;justify-items:center}
+.hero-slogan{height:100%;width:100%;min-height:0;display:grid;place-items:center}
+.hero-slogan img{display:block;width:100%;height:100%;max-height:60dvh;object-fit:contain;filter:drop-shadow(0 5px 7px #0009)}
+.hero-brand{height:100%;width:100%;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hero-logo{display:block;width:100%;height:54%;min-height:0;object-fit:contain;filter:drop-shadow(0 5px 10px #0008)}
+.hero-ball{display:block;width:100%;height:49%;min-height:0;object-fit:contain;filter:drop-shadow(0 10px 12px #0008)}
+.social-grid{flex:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(5px,.7vw,13px);width:min(100%,1500px);margin-inline:auto}
+.social-card{min-width:0;display:flex;align-items:center;justify-content:center;gap:clamp(3px,.6vw,10px);min-height:54px;padding:5px 7px;border:1px solid var(--social-color);border-radius:12px;background:linear-gradient(145deg,#191919eb,#080808e8);box-shadow:0 0 8px color-mix(in srgb,var(--social-color) 32%,transparent),inset 0 0 8px color-mix(in srgb,var(--social-color) 16%,transparent);text-decoration:none;color:white;transition:transform .18s,box-shadow .18s}
+.social-card:hover,.social-card:focus-visible{transform:translateY(-3px);box-shadow:0 0 18px var(--social-color)}
+.social-card:focus-visible{outline:2px solid white;outline-offset:3px}
+.social-mark{display:grid;place-items:center;flex:0 0 auto;width:clamp(28px,3.3vw,60px);aspect-ratio:1;color:var(--social-color);font-weight:800;font-size:clamp(22px,2vw,38px)}
+.social-mark img{width:100%;height:100%;object-fit:contain}
+.social-fallback{width:80%;aspect-ratio:1;display:grid;place-items:center;border-radius:20%;border:1px solid currentColor}
+.social-copy{min-width:0;display:flex;flex-direction:column;gap:2px;line-height:1.12;text-align:left}
+.social-copy small{font-size:clamp(9px,.65vw,12px);color:#dedede}
+.social-copy strong{font-size:clamp(11px,.9vw,17px);text-transform:uppercase;overflow-wrap:anywhere}
+.hero-tagline{flex:none;text-align:center;font-size:clamp(8px,1.05vw,15px);font-weight:600;letter-spacing:.2em;text-shadow:0 2px 5px #000}
+html[data-device="tablet"] .social-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:820px}
+html[data-device="tablet"] .social-mark{width:44px}
+@media(orientation:portrait){
+ .hero-art{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) minmax(0,1.3fr)}
+ .hero-slogan img{max-height:25dvh}
+ .hero-brand{flex-direction:row;max-height:36dvh;gap:0}
+ .hero-logo{width:63%;height:100%}
+ .hero-ball{width:37%;height:100%}
+}
+html[data-device="phone"] .layered-host{overflow:auto}
+html[data-device="phone"] .hero{padding:10px 12px;gap:8px;justify-content:space-between}
+html[data-device="phone"] .social-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+html[data-device="phone"] .social-card{min-height:48px}
+html[data-device="phone"] .social-mark{width:36px}
+html[data-device="phone"] .social-copy strong{font-size:11px}
+@media(orientation:portrait) and (max-width:600px){
+ .hero-art{min-height:260px;grid-template-rows:minmax(0,.85fr) minmax(0,1.1fr)}
+ .hero-slogan img{max-height:24dvh}
+ .hero-brand{max-height:31dvh}
+ .hero-tagline{letter-spacing:.11em}
+}
+@media(orientation:landscape) and (max-height:600px){
+ html[data-device="phone"] .hero{padding:4px 12px;gap:4px}
+ html[data-device="phone"] .hero-art{min-height:125px;grid-template-columns:42% 58%}
+ html[data-device="phone"] .hero-brand{flex-direction:row}
+ html[data-device="phone"] .hero-logo{width:62%;height:100%}
+ html[data-device="phone"] .hero-ball{width:38%;height:100%}
+ html[data-device="phone"] .hero-slogan img{max-height:48dvh}
+ html[data-device="phone"] .social-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+ html[data-device="phone"] .social-card{padding:3px;min-height:44px;flex-direction:column;gap:1px}
+ html[data-device="phone"] .social-mark{width:27px}
+ html[data-device="phone"] .social-copy small{display:none}
+ html[data-device="phone"] .social-copy strong{font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){.social-card{transition:none}}

@@ -11,50 +11,36 @@
   <meta property="og:description" content="SSR11 Fútbol Base — música, videos, fútbol y contenido creativo. Conoce el proyecto y sus políticas.">
   <meta property="og:url" content="https://ssr11futbolbase.bbvai.org/">
   <link rel="canonical" href="https://ssr11futbolbase.bbvai.org/">
-  <meta property="og:image" content="https://ssr11futbolbase.bbvai.org/img/web.png">
+  <meta property="og:image" content="https://ssr11futbolbase.bbvai.org/img/compositions/legacy/web.png">
 
-  <!-- =====================================================
-       LINKS: pega aquí tus enlaces de cada red social.
-       ===================================================== -->
-  <script>
-    const links = {
-      spotify:   "https://open.spotify.com/intl-es/artist/1fLcb04SZhkDOzlbqSeGYN",
-      youtube:   "https://www.youtube.com/@SSR11fuútbolbase",
-      facebook:  "https://www.facebook.com/SSR11FutbolBase",
-      tiktok:    "https://www.tiktok.com/@ssr11futbolbase",
-      instagram: "https://www.instagram.com/ssr11futbolbase/",
-      apple:     "https://music.apple.com/us/artist/ssr11-fútbol-base/6782267748"
-    };
-  </script>
+<link rel="stylesheet" href="assets/legal.css">
 
-  <link rel="stylesheet" href="assets/legal.css">
-
-  <script defer src="assets/cover.js"></script>
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="apple-touch-icon" href="img/pwa-icon-192.png">
+  <link rel="apple-touch-icon" href="img/pwa/icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="stylesheet" href="assets/responsive-pwa.css">
   <script defer src="assets/pwa.js"></script>
+  <link rel="stylesheet" href="assets/hero-r02.css">
+  <script defer src="assets/hero-r02.js"></script>
 </head>
-<body class="home-page">
-  <div class="cover-host">
-  <main class="stage" data-art="web" id="main" aria-label="Portada de SSR11 Fútbol Base">
-    <h1 class="sr-only">SSR11 - Música que juega contigo</h1>
-
-
-    <!-- Cada tamaño de pantalla carga su propia imagen -->
-    <img id="cover-image" src="img/web.png" alt="SSR11 - Música que juega contigo" draggable="false">
-
-    <nav aria-label="Redes sociales">
-      <a class="btn spotify"   data-red="spotify"   aria-label="Escucha en Spotify"   target="_blank" rel="noopener noreferrer"></a>
-      <a class="btn youtube"   data-red="youtube"   aria-label="Ve en YouTube"        target="_blank" rel="noopener noreferrer"></a>
-      <a class="btn facebook"  data-red="facebook"  aria-label="Síguenos en Facebook" target="_blank" rel="noopener noreferrer"></a>
-      <a class="btn tiktok"    data-red="tiktok"    aria-label="Síguenos en TikTok"   target="_blank" rel="noopener noreferrer"></a>
-      <a class="btn instagram" data-red="instagram" aria-label="Síguenos en Instagram" target="_blank" rel="noopener noreferrer"></a>
-      <a class="btn apple"     data-red="apple"     aria-label="Escucha en Apple Music" target="_blank" rel="noopener noreferrer"></a>
-    </nav>
-  </main>
+<body class="home-page layered-home">
+  <div class="cover-host layered-host">
+    <main class="hero" id="main" aria-label="Portada de SSR11 Fútbol Base">
+      <div class="hero-art">
+        <h1 class="hero-slogan"><img src="img/masters/text/musica_que_juega_contigo.png" alt="Música que juega contigo"></h1>
+        <div class="hero-brand"><img class="hero-logo" src="img/masters/logos/logo_ssr11.png" alt="SSR11 Fútbol Base"><img class="hero-ball" src="img/masters/balls/balon_logo_65.png" alt="Balón 65"></div>
+      </div>
+      <nav class="social-grid" aria-label="Redes sociales oficiales">
+      <a class="social-card" style="--social-color:#1ed760" data-social="spotify" href="https://open.spotify.com/intl-es/artist/1fLcb04SZhkDOzlbqSeGYN" target="_blank" rel="noopener noreferrer" aria-label="Escucha en Spotify"><span class="social-mark"><span class="social-fallback" aria-hidden="true">♫</span></span><span class="social-copy"><small>Escucha en</small><strong>Spotify</strong></span></a>
+      <a class="social-card" style="--social-color:#ff302b" data-social="youtube" href="https://www.youtube.com/@SSR11fuútbolbase" target="_blank" rel="noopener noreferrer" aria-label="Ve en YouTube"><span class="social-mark"><span class="social-fallback" aria-hidden="true">▶</span></span><span class="social-copy"><small>Ve en</small><strong>YouTube</strong></span></a>
+      <a class="social-card" style="--social-color:#2f8eff" data-social="facebook" href="https://www.facebook.com/SSR11FutbolBase" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Facebook"><span class="social-mark"><span class="social-fallback" aria-hidden="true">f</span></span><span class="social-copy"><small>Síguenos en</small><strong>Facebook</strong></span></a>
+      <a class="social-card" style="--social-color:#26f4ef" data-social="tiktok" href="https://www.tiktok.com/@ssr11futbolbase" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en TikTok"><span class="social-mark"><span class="social-fallback" aria-hidden="true">♪</span></span><span class="social-copy"><small>Síguenos en</small><strong>TikTok</strong></span></a>
+      <a class="social-card" style="--social-color:#e544cc" data-social="instagram" href="https://www.instagram.com/ssr11futbolbase/" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Instagram"><span class="social-mark"><span class="social-fallback" aria-hidden="true">◎</span></span><span class="social-copy"><small>Síguenos en</small><strong>Instagram</strong></span></a>
+      <a class="social-card" style="--social-color:#ff347c" data-social="apple_music" href="https://music.apple.com/us/artist/ssr11-fútbol-base/6782267748" target="_blank" rel="noopener noreferrer" aria-label="Escucha en Apple Music"><span class="social-mark"><span class="social-fallback" aria-hidden="true">♫</span></span><span class="social-copy"><small>Escucha en</small><strong>Apple Music</strong></span></a>
+      </nav>
+      <p class="hero-tagline">MÚSICA · VIDEOS · FÚTBOL · ESTILO DE VIDA</p>
+    </main>
   </div>
     <nav class="legal-nav app-nav" aria-label="Primary navigation">
       <a class="home-link" href="./" aria-current="page">Home</a>
@@ -66,11 +52,6 @@
 
 
 
-  <script>
-    // Asigna a cada botón el enlace definido en la variable "links"
-    document.querySelectorAll("[data-red]").forEach(function (a) {
-      a.href = links[a.dataset.red] || "#";
-    });
-  </script>
+
 </body>
 </html>

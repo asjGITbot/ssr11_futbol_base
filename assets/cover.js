@@ -15,7 +15,7 @@
   if(stage.dataset.file===item.file)return;
   stage.dataset.file=item.file;stage.dataset.art=item.art;
   stage.style.setProperty('--ratio',item.ratio);
-  image.src='img/'+item.file;
+  image.src='img/compositions/legacy/'+item.file;
  }
  image.addEventListener('load',()=>{if(image.naturalWidth&&image.naturalHeight)stage.style.setProperty('--ratio',image.naturalWidth/image.naturalHeight);});
  window.addEventListener('ssr11-layout',update);
