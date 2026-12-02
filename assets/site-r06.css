@@ -1,0 +1,69 @@
+/* R06 — Option B: shared warm cinematic atmosphere. Original master assets preserved. */
+.cinematic-home::before{
+ background-color:#110d0b;
+ filter:sepia(.12) saturate(1.12) contrast(1.06) brightness(.92);
+}
+.cinematic-home::after{
+ background:
+ linear-gradient(180deg,#08090de8 0%,#100b0c38 24%,#170c0612 48%,#0c0c0b21 65%,#080b0bd9 91%,#080b0e 100%),
+ linear-gradient(90deg,#090c1185,transparent 50%,#0d0b0d28),
+ radial-gradient(ellipse at 54% 56%,#e7862720 0%,transparent 52%);
+}
+.cinematic-home .cinema-header{border-bottom-color:#efac7733}
+.cinematic-home .cinema-header .app-nav a[aria-current="page"]{border-bottom-color:#ff9b51}
+.cinema-footer{border-top-color:#efac7726}
+.cinema-copy h1 img{
+ filter:brightness(.87) sepia(.23) saturate(.91) contrast(1.04) drop-shadow(0 4px 5px #140b08a6) drop-shadow(0 0 16px #e76a1929);
+}
+.cinema-art .ball-light{
+ background:radial-gradient(ellipse at 40% 39%,#ff9b3824 0%,#f87a1811 32%,transparent 66%);
+}
+.cinema-ball-wrap{position:relative;width:100%;min-width:0;isolation:isolate}
+.cinema-ball-wrap .cinema-ball{
+ position:relative;z-index:1;
+ filter:brightness(.79) sepia(.16) saturate(1.05) contrast(1.08) drop-shadow(0 13px 18px #0906047d);
+}
+.cinema-ball-wrap::before{
+ content:"";position:absolute;z-index:0;bottom:3%;left:19%;right:13%;height:10%;
+ background:radial-gradient(ellipse,#090704c4, #130a0660 40%,transparent 72%);
+ filter:blur(8px);pointer-events:none;
+}
+/* Directional shading follows the PNG alpha, not its rectangular canvas. */
+@supports (mask-image:url("")) or (-webkit-mask-image:url("")){
+ .cinema-ball-wrap::after{
+  content:"";position:absolute;z-index:2;inset:0;pointer-events:none;
+  background:linear-gradient(145deg,#ffb36438 0%,#ed8b2920 25%,transparent 44%,#170e142e 67%,#100b0bc4 100%);
+  -webkit-mask:url('../img/masters/balls/balon_logo_ssr11.png') center/contain no-repeat;
+  mask:url('../img/masters/balls/balon_logo_ssr11.png') center/contain no-repeat;
+ }
+}
+.cinematic-home .social-card{
+ background:linear-gradient(145deg,#1c1614d9,#090b0cf0);
+ box-shadow:0 3px 14px #0005;
+}
+.cinematic-home .cinema-social .social-card{background:#0b0a0ab0}
+.cinematic-home .cinema-social-caption{color:#eee1d6}
+.cinematic-inner::before{background-position:center 48%;filter:sepia(.15) saturate(1.1) brightness(.78)}
+.cinematic-inner::after{
+ background:linear-gradient(180deg,#090a0ee0 0%,#120c0c9c 22%,#100d0de0 64%,#080b0ef5 100%),
+ linear-gradient(90deg,#080b0ec7,#2010092e 60%,#0a0b0e92);
+}
+.cinematic-inner .inner-kicker,.cinematic-inner .section-number{color:#ffb278}
+.cinematic-inner h1{color:#fff4e9;text-shadow:0 3px 20px #120806a8}
+.cinematic-inner h2,.cinematic-inner h3{color:#fff1e5}
+.cinematic-inner p{color:#e7ddd4}
+.cinematic-inner .policy-context{background:#1c1311dc;border-left-color:#ec914f}
+.cinematic-inner .legal-card-r04,.cinematic-inner .about-card,.cinematic-inner .about-section{
+ background:linear-gradient(145deg,#241a17ed,#100e10f5);
+ border:1px solid #e5a17135;
+ box-shadow:0 8px 25px #0005;
+}
+.cinematic-about .about-intro{display:block;margin-bottom:clamp(26px,4vw,48px);padding-block:clamp(4px,1vw,15px) 12px;border-bottom:1px solid #e5a17138}
+.cinematic-about .about-lead{max-width:900px}
+@media(orientation:portrait){
+ .cinematic-home:not(.cinematic-inner)::after{background:linear-gradient(180deg,#090a0de8,#160e0c35 32%,#100c0a18 55%,#080b0edc 88%,#080b0e)}
+}
+@media(max-width:600px),(orientation:landscape) and (max-height:600px){
+ .cinematic-home .cinema-header .app-nav a[aria-current="page"]{color:#ffb278;border-bottom:0}
+ .cinema-ball-wrap::before{filter:blur(5px)}
+}
