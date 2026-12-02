@@ -24,6 +24,9 @@
   <link rel="stylesheet" href="assets/hero-r03.css">
   <script defer src="assets/hero-r02.js"></script>
   <link rel="stylesheet" href="assets/site-r04.css">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/pwa/icon-192.png?v=R05">
+  <link rel="icon" type="image/svg+xml" href="img/pwa/icon.svg?v=R05">
+  <link rel="stylesheet" href="assets/site-r05.css">
 </head>
 <body class="home-page cinematic-home">
   <header class="cinema-header">
@@ -31,22 +34,21 @@
     <nav class="legal-nav app-nav" aria-label="Navegación principal">
       <a class="home-link" href="./" aria-current="page">Inicio</a>
       <a href="./about/">Nosotros</a>
-      <a class="mobile-legal" href="./privacy/">Privacidad</a>
-      <a class="mobile-legal" href="./terms/">Términos</a>
-      <a class="mobile-legal" href="./data-deletion/" aria-label="Eliminación de datos">Datos</a>
+      <a href="./privacy/">Privacidad</a>
+      <a href="./terms/">Términos</a>
+      <a href="./data-deletion/" aria-label="Eliminación de datos">Eliminación de datos</a>
     </nav>
     <span class="official"><i></i> SITIO OFICIAL</span>
+    <button type="button" class="install-pwa install-cta" hidden>Instalar sitio web</button>
   </header>
   <main class="cinema-main" id="main">
     <section class="cinema-hero" aria-label="Música que juega contigo">
       <div class="cinema-copy">
-        <p class="eyebrow">FÚTBOL <b>·</b> MÚSICA <b>·</b> CULTURA</p>
         <h1><img src="img/masters/text/musica_que_juega_contigo.png" alt="Música que juega contigo" fetchpriority="high"></h1>
-        <p class="cinema-description">La pasión por el fútbol, al ritmo de nuestra música.</p>
       </div>
       <div class="cinema-art">
         <div class="ball-light" aria-hidden="true"></div>
-        <img class="cinema-ball" src="img/masters/balls/balon_logo_65.png" alt="Balón oficial 65" fetchpriority="high">
+        <img class="cinema-ball" src="img/masters/balls/balon_logo_ssr11.png" alt="Balón oficial SSR11" fetchpriority="high">
       </div>
     </section>
     <section class="cinema-social" aria-label="Escucha y sigue a SSR11">
@@ -59,10 +61,11 @@
       <a class="social-card" style="--social-color:#e544cc" data-social="instagram" href="https://www.instagram.com/ssr11futbolbase/" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Instagram"><span class="social-mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="17.5" cy="6.6" r="1.3" fill="currentColor"/></svg></span><span class="social-copy"><small>Síguenos en</small><strong>Instagram</strong></span></a>
       <a class="social-card" style="--social-color:#ff347c" data-social="apple_music" href="https://music.apple.com/us/artist/ssr11-fútbol-base/6782267748" target="_blank" rel="noopener noreferrer" aria-label="Escucha en Apple Music"><span class="social-mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="1" y="1" width="22" height="22" rx="5" fill="currentColor"/><path d="M10 17V7l9-2v10m-9-5 9-2" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" fill="none"/><ellipse cx="7.7" cy="17.5" rx="2.7" ry="2" fill="#fff"/><ellipse cx="16.7" cy="15.5" rx="2.7" ry="2" fill="#fff"/></svg></span><span class="social-copy"><small>Escucha en</small><strong>Apple Music</strong></span></a>
       </nav>
+      <p class="cinema-social-caption">La pasión por el fútbol, al ritmo de nuestra música.</p>
     </section>
   </main>
   <footer class="cinema-footer">
-    <span>SSR11 Fútbol Base <b>·</b> R04</span>
+    <span>SSR11 Fútbol Base <b>·</b> R05</span>
     <nav aria-label="Información legal"><a href="./privacy/">Privacidad</a><a href="./terms/">Términos</a><a href="./data-deletion/">Eliminación de datos</a></nav>
     <span>MÚSICA <b>·</b> VIDEOS <b>·</b> FÚTBOL</span>
   </footer>

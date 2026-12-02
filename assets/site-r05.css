@@ -1,0 +1,28 @@
+/* R05 — requested home refinements and consistent navigation. */
+.cinematic-home .cinema-header{gap:clamp(10px,1.4vw,22px)}
+.cinematic-home .cinema-header .cinema-brand{flex:none}
+.cinematic-home .cinema-header .app-nav{gap:clamp(6px,1.1vw,18px);flex-wrap:nowrap}
+.cinematic-home .cinema-header .app-nav a{display:flex;align-items:center;justify-content:center;font-size:clamp(11px,1vw,13px)}
+.cinematic-home .cinema-header .official{flex:none}
+.cinematic-home .cinema-header .install-cta{display:inline-flex;align-items:center;justify-content:center;flex:none;gap:6px;min-height:40px;padding:8px 13px;border:1px solid #ff925a90;border-radius:9px;background:#0a0a0a80;color:#ffd4bb;font:700 12px/1.2 Arial,Helvetica,sans-serif;white-space:nowrap;cursor:pointer}
+.cinematic-home .cinema-header .install-cta[hidden]{display:none!important}
+.cinematic-home .cinema-header .install-cta:hover{background:#ff925a25}
+.cinematic-home .cinema-header .install-cta .nav-icon{display:none}
+.cinematic-home .cinema-social .social-card{background:rgba(0,0,0,.48);backdrop-filter:blur(3px);box-shadow:0 0 10px color-mix(in srgb,var(--social-color) 22%,transparent)}
+.cinematic-home .cinema-social .social-card:hover,.cinematic-home .cinema-social .social-card:focus-visible{background:rgba(0,0,0,.65);box-shadow:0 0 18px color-mix(in srgb,var(--social-color) 48%,transparent)}
+.cinematic-home .cinema-social-caption{margin:16px auto 0;text-align:center;font-size:clamp(13px,1.15vw,18px);line-height:1.45;color:#e8edf2;text-shadow:0 2px 6px #000b}
+@media (min-width:601px) and (max-width:1100px) and (min-height:601px){
+ .cinematic-home .cinema-header{flex-wrap:wrap;gap:5px 14px;padding-block:8px}
+ .cinematic-home .cinema-header .official{margin-left:auto}
+ .cinematic-home .cinema-header .app-nav{order:3;flex-basis:100%;justify-content:flex-end;gap:18px;margin-left:0}
+}
+@media(max-width:600px),(orientation:landscape) and (max-height:600px){
+ .cinematic-home .cinema-header{gap:8px;flex-wrap:nowrap}
+ .cinematic-home .cinema-header .official{margin-left:auto;font-size:8px;letter-spacing:.04em;padding:6px}
+ .cinematic-home .cinema-header .install-cta{min-height:36px;padding:5px 7px;font-size:10px;white-space:normal;text-align:center;max-width:100px}
+ .cinematic-home .cinema-header .app-nav{gap:2px}
+ .cinematic-home .cinema-header .app-nav a{flex:1 1 0;min-width:0;white-space:normal;overflow-wrap:normal;font-size:clamp(9px,2.3vw,11px);line-height:1.1;text-align:center;min-height:48px}
+ .cinematic-home .cinema-header .app-nav a span{max-width:100%}
+ .cinematic-home .cinema-social-caption{margin-top:10px;font-size:13px}
+}
+@media(max-width:350px){.cinematic-home .cinema-header .cinema-brand{gap:4px;font-size:14px}.cinematic-home .cinema-header .cinema-brand img{width:33px;height:33px}.cinematic-home .cinema-header .official{padding:4px;font-size:7px}.cinematic-home .cinema-header .install-cta{font-size:9px;padding:5px;max-width:78px}}
