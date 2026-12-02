@@ -1,0 +1,38 @@
+/* R04: shared cinematic identity across all five routes. Home composition stays R03. */
+.cinematic-home .cinema-header .app-nav .install-pwa{border:1px solid #ff925a90;border-radius:9px;padding:8px 13px;color:#ffd4bb;background:#f47b2612;font-weight:700}
+.cinematic-home .cinema-header .app-nav .install-pwa[hidden]{display:none!important}
+.cinema-footer a[aria-current="page"]{color:#ffac7b;text-decoration:underline;text-underline-offset:4px}
+.cinematic-inner::before{position:fixed;background-position:center center}
+.cinematic-inner::after{position:fixed;background:linear-gradient(180deg,#080e14dd 0%,#080e14b8 30%,#080e14e6 85%,#080e14),linear-gradient(90deg,#080e14d9,#080e1466 55%,#080e14c4)}
+.cinematic-inner .cinema-header{flex:none}
+.cinematic-inner .inner-main{flex:1;width:min(100%,1450px);margin-inline:auto;padding:clamp(25px,5vw,64px) clamp(18px,4.4vw,76px) clamp(36px,5vw,72px)}
+.inner-article{width:100%;min-width:0}
+.inner-kicker{color:#ff985d;font-weight:800;font-size:11px;letter-spacing:.17em;line-height:1.5}
+.cinematic-inner h1{font-size:clamp(34px,4.8vw,66px);font-weight:900;letter-spacing:-.035em;line-height:1.08;margin:12px 0 18px;color:#fff}
+.cinematic-inner h2{color:#fff;font-size:clamp(19px,2vw,26px);line-height:1.3}
+.cinematic-inner h3{color:#fff;font-size:19px;line-height:1.4}
+.cinematic-inner p{font-size:clamp(14px,1.12vw,17px);line-height:1.65;color:#d9e0e7;overflow-wrap:anywhere}
+.cinematic-inner .inner-kicker{font-size:11px;color:#ff985d}
+.cinematic-inner .inner-article a:not(.social-card){color:#ffb185;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.inner-title{max-width:950px;margin-bottom:28px}
+.cinematic-inner .policy-context{border-left:3px solid #f47a3c;padding:9px 15px;background:#0d1724a8;margin-top:8px;max-width:900px}
+.legal-grid-r04,.cinematic-inner .about-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.legal-card-r04,.cinematic-inner .about-card,.cinematic-inner .about-section{background:linear-gradient(145deg,#16202bef,#0a121bf5);border:1px solid #ffffff25;border-radius:15px;padding:clamp(18px,2.4vw,30px);box-shadow:0 8px 26px #0002;min-width:0}
+.legal-card-r04{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.section-number{font-size:12px;font-weight:800;letter-spacing:.12em;color:#ff985d}
+.legal-card-r04 h2{font-size:clamp(18px,1.65vw,23px)}
+.legal-card-r04:last-child:nth-child(odd){grid-column:1/-1}
+.about-intro{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:18px;margin-bottom:24px}
+.about-ball{width:100%;height:clamp(170px,25vw,350px);object-fit:contain;filter:drop-shadow(0 12px 20px #0008)}
+.cinematic-inner .about-lead{font-size:clamp(17px,1.6vw,23px);max-width:720px}
+.cinematic-inner .about-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin:15px 0 20px}
+.cinematic-inner .about-card h3,.cinematic-inner .about-section h2{margin-bottom:12px}
+.cinematic-inner .about-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.cinematic-inner .about-section:first-child,.cinematic-inner .about-section--wide{grid-column:1/-1}
+.cinematic-inner .about-section:nth-child(2){grid-column:1/-1}
+.cinematic-inner .about-section .social-grid{margin-top:20px}
+.cinematic-inner .about-section p+p{margin-top:12px}
+.skip-link-r04{position:fixed;top:-100px;left:12px;z-index:99;background:white;color:#080e14;padding:12px;border-radius:5px}.skip-link-r04:focus{top:12px}
+@media(max-width:1000px){.cinematic-inner .about-grid{grid-template-columns:1fr 1fr}.cinematic-inner .about-card:last-child{grid-column:1/-1}}
+@media(max-width:600px){.cinematic-inner .inner-main{padding:24px 16px 30px}.legal-grid-r04,.cinematic-inner .about-grid,.cinematic-inner .about-sections,.about-intro{grid-template-columns:1fr;gap:12px}.about-ball{height:170px}.about-intro{margin-bottom:20px}.cinematic-inner .about-card:last-child{grid-column:auto}.inner-title{margin-bottom:20px}.cinematic-inner h1{margin:8px 0 15px}.cinematic-home .cinema-header .app-nav .install-pwa{font-size:9px;padding:4px 1px;white-space:normal;text-align:center;line-height:1.12;border-radius:7px}.cinematic-home .cinema-header .app-nav{align-items:stretch}.cinematic-home .cinema-header .app-nav .install-pwa span{max-width:70px}.cinematic-inner .cinema-footer nav{display:flex;justify-content:center;gap:12px}.cinematic-inner .cinema-footer{padding-bottom:12px}}
+@media(orientation:landscape) and (max-height:600px){.cinematic-home .cinema-header .app-nav .install-pwa{font-size:10px;padding:4px 2px;white-space:normal}.cinematic-inner .inner-main{padding-block:20px 26px}.cinematic-inner .cinema-footer nav{display:flex}}

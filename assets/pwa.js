@@ -15,10 +15,10 @@
  let pending=null,button=null;
  if(nav){
   [...nav.querySelectorAll('a')].forEach((a,i)=>{if(!icons[i])return;const label=document.createElement('span');label.textContent=a.textContent.trim();a.replaceChildren(icon(icons[i]),label);});
-  button=document.createElement('button');button.type='button';button.className='install-pwa';button.hidden=true;const label=document.createElement('span');label.textContent='Instalar';button.append(icon('M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5'),label);nav.append(button);
+  button=document.createElement('button');button.type='button';button.className='install-pwa';button.hidden=true;const label=document.createElement('span');label.textContent='Instalar sitio web';button.append(icon('M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5'),label);nav.append(button);
   const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-  if(ios&&!standalone())button.hidden=false;
-  button.addEventListener('click',async()=>{if(pending){const prompt=pending;pending=null;button.hidden=true;try{await prompt.prompt();const choice=await prompt.userChoice;if(choice.outcome!=='accepted')button.hidden=ios?false:true;}catch(e){console.warn('SSR11 install',e);}}else if(ios){alert('En Safari, pulsa Compartir y luego Añadir a pantalla de inicio.');}});
+  if(!standalone())button.hidden=false;
+  button.addEventListener('click',async()=>{if(pending){const prompt=pending;pending=null;button.hidden=true;try{await prompt.prompt();const choice=await prompt.userChoice;if(choice.outcome!=='accepted')button.hidden=standalone();}catch(e){console.warn('SSR11 install',e);}}else if(ios){alert('En Safari, pulsa Compartir y luego Añadir a pantalla de inicio.');}else if(!standalone()){alert('Abre el menú del navegador y selecciona Instalar aplicación o Añadir a pantalla de inicio, si está disponible.');}});
  }
  addEventListener('beforeinstallprompt',event=>{event.preventDefault();pending=event;if(button&&!standalone())button.hidden=false;});
  addEventListener('appinstalled',()=>{pending=null;if(button)button.hidden=true;});
