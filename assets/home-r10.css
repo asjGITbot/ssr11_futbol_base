@@ -1,0 +1,2 @@
+/* R10: lower social block only, using half of available space below the buttons. */
+.stable-r09 .cinema-social { transform: translateY(var(--social-offset-r10, 0px)); }
