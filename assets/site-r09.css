@@ -1,0 +1,54 @@
+/* R09: restore stable document flow, one stadium backdrop, bounded artwork. */
+.home-page.cinematic-home.stable-r09{
+ --art-h:clamp(180px,min(42vh,23vw),440px);
+}
+.stable-r09 .cinema-main{
+ flex:1 0 auto;min-height:0;max-width:1600px;width:100%;
+ display:flex;flex-direction:column;justify-content:center;align-items:center;
+ gap:clamp(16px,3vh,32px);padding-block:clamp(18px,4vh,42px);
+}
+.stable-r09 .cinema-hero{
+ position:relative;width:100%;height:auto;min-height:0;
+ display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,3vw,52px);align-items:center;
+}
+.stable-r09 .cinema-copy,.stable-r09 .cinema-art{
+ position:relative;inset:auto;width:100%;height:var(--art-h);min-width:0;min-height:0;
+ display:flex;align-items:center;justify-content:center;padding:0;margin:0;
+}
+.stable-r09 .cinema-copy h1{
+ display:block;width:100%;height:var(--art-h);min-width:0;min-height:0;margin:0;
+}
+.stable-r09 .cinema-copy h1 img{
+ display:block;width:100%;height:var(--art-h);max-height:var(--art-h);object-fit:contain;object-position:center;
+}
+.stable-r09 .cinema-art .cinema-ball-wrap{
+ width:var(--art-h);height:var(--art-h);max-width:100%;min-height:0;margin:0;
+}
+.stable-r09 .cinema-ball-wrap .cinema-ball{
+ display:block;width:100%;height:100%;max-height:var(--art-h);object-fit:contain;
+}
+.stable-r09 .cinema-social{
+ position:relative;inset:auto;flex:none;width:min(100%,1080px);max-width:none;margin:0 auto;
+}
+.stable-r09 .cinema-social h2{margin-bottom:10px}
+.stable-r09 .cinema-social .social-grid{gap:clamp(6px,.8vw,12px)}
+.stable-r09 .cinema-social .social-card{min-height:54px;padding:8px;gap:8px;background:#0009;backdrop-filter:blur(2px)}
+.stable-r09 .cinema-social .social-mark{width:clamp(23px,2vw,36px)}
+.stable-r09 .cinema-social-caption{margin:12px 0 0;text-align:center}
+.stable-r09 .cinema-header,.stable-r09 .cinema-footer{flex:none}
+@media(orientation:portrait){
+ .home-page.cinematic-home.stable-r09{--art-h:clamp(140px,25vh,300px)}
+ .stable-r09 .cinema-hero{grid-template-columns:1fr;gap:12px}
+ .stable-r09 .cinema-main{gap:18px;padding-block:18px}
+}
+@media(max-width:600px) and (orientation:portrait){
+ .home-page.cinematic-home.stable-r09{--art-h:clamp(125px,23vh,235px)}
+ .stable-r09 .cinema-social .social-card{min-height:48px;padding:6px}
+}
+@media(orientation:landscape) and (max-height:600px){
+ .home-page.cinematic-home.stable-r09{--art-h:clamp(110px,34vh,220px)}
+ .stable-r09 .cinema-main{gap:8px;padding-block:8px}
+ .stable-r09 .cinema-social .social-card{min-height:44px;padding:5px;gap:4px}
+ .stable-r09 .cinema-social .social-mark{width:22px}
+ .stable-r09 .cinema-social-caption{margin-top:6px}
+}
