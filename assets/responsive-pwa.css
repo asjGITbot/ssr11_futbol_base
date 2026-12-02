@@ -1,0 +1,50 @@
+/* R01 — proportional artwork and standalone navigation. */
+:root{--app-nav-height:64px;--safe-bottom:env(safe-area-inset-bottom,0px);--safe-top:env(safe-area-inset-top,0px)}
+.home-page,.home-page *,.home-page *::before,.home-page *::after{box-sizing:border-box;margin:0}
+.home-page{height:100vh;height:100dvh;background:#0a0a0a;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden;padding-top:var(--safe-top)}
+.cover-host{grid-row:2;min-width:0;min-height:0;display:grid;place-items:center;container-type:size;overflow:hidden}
+.stage{--ratio:1.77777778;--r:.009;position:relative;width:min(100cqw,calc(100cqh * var(--ratio)));aspect-ratio:var(--ratio);max-width:100%;max-height:100%;flex:none}
+.stage[data-art="tablet"]{--ratio:1.33333333;--r:.014}
+.stage[data-art="movil"]{--ratio:.4620853;--r:.03}
+.stage>img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.stage .btn{position:absolute;display:block;border-radius:8%;-webkit-tap-highlight-color:transparent;transition:transform .18s,box-shadow .18s,background-color .18s}
+.stage .btn:hover,.stage .btn:focus-visible{transform:scale(1.05);background-color:rgba(255,255,255,.07);box-shadow:0 0 16px var(--glow)}
+.stage .btn:active{transform:scale(.98)}
+.stage .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.spotify{--glow:#1ed760}.youtube{--glow:#ff2a2a}.facebook{--glow:#2a7bff}.tiktok{--glow:#25f4ee}.instagram{--glow:#d43cff}.apple{--glow:#ff3c7d}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.stage[data-art="web"] .spotify{left:2.917%;top:81.852%;width:15.208%;height:9.907%}
+.stage[data-art="web"] .youtube{left:18.438%;top:82.315%;width:15.365%;height:9.907%}
+.stage[data-art="web"] .facebook{left:33.958%;top:82.222%;width:15.833%;height:10.000%}
+.stage[data-art="web"] .tiktok{left:50.052%;top:82.222%;width:15.156%;height:9.630%}
+.stage[data-art="web"] .instagram{left:65.625%;top:82.407%;width:15.677%;height:10.093%}
+.stage[data-art="web"] .apple{left:81.146%;top:82.315%;width:15.625%;height:9.907%}
+.stage[data-art="tablet"] .spotify{left:26.855%;top:75.130%;width:16.992%;height:8.203%}
+.stage[data-art="tablet"] .youtube{left:44.141%;top:75.521%;width:17.188%;height:8.203%}
+.stage[data-art="tablet"] .facebook{left:61.621%;top:75.391%;width:17.578%;height:8.333%}
+.stage[data-art="tablet"] .tiktok{left:27.246%;top:85.417%;width:16.797%;height:8.073%}
+.stage[data-art="tablet"] .instagram{left:44.629%;top:85.547%;width:17.188%;height:8.464%}
+.stage[data-art="tablet"] .apple{left:61.914%;top:85.547%;width:17.480%;height:8.203%}
+.stage[data-art="movil"] .spotify{left:33.590%;top:39.988%;width:36.154%;height:6.161%}
+.stage[data-art="movil"] .youtube{left:32.821%;top:46.623%;width:36.538%;height:6.102%}
+.stage[data-art="movil"] .facebook{left:33.333%;top:53.199%;width:36.538%;height:6.220%}
+.stage[data-art="movil"] .tiktok{left:32.692%;top:59.893%;width:36.026%;height:5.983%}
+.stage[data-art="movil"] .instagram{left:32.564%;top:66.528%;width:37.179%;height:6.220%}
+.stage[data-art="movil"] .apple{left:31.410%;top:73.104%;width:37.179%;height:6.043%}
+.home-page>.app-nav{grid-row:1;display:flex;justify-content:flex-end;padding:6px max(12px,env(safe-area-inset-right,0px));gap:6px;background:#100a09;z-index:10}
+.legal-nav .install-pwa{font:inherit;font-size:11px;color:#fff3de;border:1px solid #ffad55;border-radius:8px;background:#3a2512;padding:8px 12px;min-height:39px;cursor:pointer}
+.legal-nav .install-pwa[hidden]{display:none!important}
+.legal-nav .nav-icon{display:none;width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html[data-device="phone"] .home-page{grid-template-rows:minmax(0,1fr) auto}
+html[data-device="phone"] .cover-host{grid-row:1}
+html[data-device="phone"] .home-page>.app-nav,html[data-device="phone"] .policy-header .legal-nav{display:flex;align-items:stretch;justify-content:space-around;flex-wrap:nowrap;gap:2px;grid-row:2;width:100%;max-width:none;margin:0;padding:5px max(5px,env(safe-area-inset-right,0px)) calc(5px + var(--safe-bottom)) max(5px,env(safe-area-inset-left,0px));background:#130d0b;border-top:1px solid #6d3c20}
+html[data-device="phone"] .legal-nav a,html[data-device="phone"] .legal-nav a.home-link,html[data-device="phone"] .legal-nav .install-pwa{display:flex;flex:1 1 0;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:auto;min-width:0;min-height:49px;padding:4px 1px;border:0;border-radius:8px;background:transparent;color:#e4d7c9;font:600 clamp(8px,2.4vw,11px)/1.1 Arial,sans-serif;letter-spacing:0;white-space:normal;overflow-wrap:normal;text-align:center;box-shadow:none}
+html[data-device="phone"] .legal-nav a[aria-current="page"]{color:#ffba68;background:#3d2112}
+html[data-device="phone"] .legal-nav .nav-icon{display:block}
+html[data-device="phone"] .policy-header .legal-nav{position:fixed;bottom:0;left:0;right:0;z-index:50}
+html[data-device="phone"] .policy-page{padding-bottom:calc(var(--app-nav-height) + var(--safe-bottom))}
+html[data-device="phone"] .policy-header{padding-top:max(10px,var(--safe-top))}
+@media(orientation:landscape) and (max-height:600px){
+ html[data-device="phone"] .legal-nav a,html[data-device="phone"] .legal-nav a.home-link,html[data-device="phone"] .legal-nav .install-pwa{flex-direction:row;min-height:44px;gap:4px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.stage .btn{transition:none}}
