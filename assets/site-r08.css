@@ -1,0 +1,100 @@
+/* R08 — approved 5.15:1 panoramic reference, measured layout.
+   Reference content rectangle x=5..726, y=0..140:
+   slogan center 30%, ball center 63%, social strip 20..68%.
+   Preserve master artwork and independent interactive links. */
+@media (min-width:1050px) and (min-height:440px) and (orientation:landscape){
+ .home-page.cinematic-home.panorama-r08{
+  --scene-h:clamp(230px,19.42vw,540px);
+  --header-h:clamp(56px,4vw,80px);
+  min-height:100dvh;padding:0;
+  background:#0a0b0c;
+ }
+ .panorama-r08::before{
+  background-position:center 56%;filter:brightness(.58) saturate(.88);
+ }
+ .panorama-r08::after{
+  background:linear-gradient(180deg,#08090cdd 0%,#100d0d5c 25%,transparent 48%,#090c0d70 76%,#080a0dec 100%);
+ }
+ .panorama-r08 .cinema-header{
+  min-height:var(--header-h);width:min(100%,1600px);flex:none;
+  padding-inline:clamp(24px,5vw,76px);background:transparent;
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-main{
+  flex:0 0 auto;position:relative;isolation:isolate;
+  width:100%;max-width:none;height:var(--scene-h);min-height:0;
+  margin-block:auto;padding:0;gap:0;display:block;
+ }
+ .panorama-r08 .cinema-main::before{
+  content:"";position:absolute;inset:-12% 0;z-index:-2;pointer-events:none;
+  background:url('../img/masters/backgrounds/stadium_header.png') center 57%/100% auto no-repeat;
+  filter:brightness(.83) saturate(1.01) sepia(.08) contrast(1.02);
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent);
+  mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent);
+ }
+ .panorama-r08 .cinema-main::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+   radial-gradient(ellipse at 50% 58%,#ffab5540 0%,#f4a34b13 28%,transparent 57%),
+   radial-gradient(ellipse at 18% 70%,#d2b9a14a 0%,#d2b9a11b 12%,transparent 31%),
+   radial-gradient(ellipse at 77% 69%,#e6bd8d40 0%,#d1ae811a 15%,transparent 35%),
+   linear-gradient(180deg,#0b090a40,transparent 23%,transparent 65%,#05080772 95%,transparent);
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-hero{
+  position:absolute;inset:0;width:100%;height:100%;min-height:0;display:block;
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-hero::before{display:none}
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-copy{
+  position:absolute;top:11%;left:19%;width:22%;height:62%;
+  display:grid;place-items:center;padding:0;
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-copy h1{width:100%;height:100%;margin:0}
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-copy h1 img{
+  width:100%;height:100%;object-fit:contain;object-position:center;
+  filter:brightness(.94) sepia(.14) drop-shadow(0 2px 4px #090503ba);
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-art{
+  position:absolute;top:9%;left:55.2%;width:15%;height:70%;
+  display:grid;place-items:center;
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-art .cinema-ball-wrap{
+  width:100%;height:100%;max-width:none;position:relative;display:grid;place-items:center;
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-ball-wrap .cinema-ball{
+  width:100%;height:100%;object-fit:contain;object-position:center bottom;
+  filter:brightness(.95) sepia(.10) saturate(1.10) contrast(1.03) drop-shadow(0 4px 6px #08050491);
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-ball-wrap::after{
+  mask-position:center bottom;-webkit-mask-position:center bottom;
+  background:linear-gradient(155deg,#ffd6a641 0%,#ffbc671b 30%,transparent 48%,#24130b26 73%,#130a0a85 100%);
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-ball-wrap::before{bottom:0%;height:8%;left:15%;right:15%}
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-art .ball-light{width:165%;height:115%;left:-32.5%;bottom:-3%}
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-social{
+  position:absolute;z-index:4;left:19.8%;top:75.2%;width:48.4%;max-width:none;margin:0;
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-social h2{
+  margin:0 0 clamp(3px,.28vw,6px);font-size:clamp(9px,.63vw,13px);line-height:1.1;
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-social .social-grid{
+  grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(4px,.5vw,10px)
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-social .social-card{
+  min-height:clamp(34px,2.2vw,46px);padding:4px 6px;
+  gap:clamp(3px,.4vw,8px);border-radius:6px;background:#040404a1;
+ }
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-social .social-mark{width:clamp(17px,1.4vw,28px)}
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-social .social-copy small{font-size:clamp(7px,.46vw,9px)}
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-social .social-copy strong{font-size:clamp(10px,.72vw,14px)}
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-social-caption{
+  margin:clamp(4px,.4vw,8px) 0 0;font-size:clamp(11px,.77vw,15px);line-height:1.2;
+ }
+ .panorama-r08 .cinema-footer{flex:none}
+}
+@media (min-width:1050px) and (min-height:440px) and (orientation:landscape) and (max-width:1250px){
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-social{left:16%;width:56%}
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-social .social-card{padding:4px}
+}
+@media (min-width:1050px) and (min-height:440px) and (orientation:landscape) and (min-aspect-ratio:4/1){
+ .home-page.panorama-r08{min-height:0}
+ .home-page.panorama-r08:not(.cinematic-inner) .cinema-main{margin-block:0}
+}
